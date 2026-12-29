@@ -3,7 +3,7 @@
 **Slot Stacking and Procedural Self-Certification in a Heterogeneous, Separately-Seated Multi-Agent Team**
 
 **Status: self-archived preprint — not peer reviewed.**
-DOI: [10.5281/zenodo.25749873](https://doi.org/10.5281/zenodo.25749873)
+DOI (all versions): [10.5281/zenodo.25749872](https://doi.org/10.5281/zenodo.25749872)
 
 Author: Yongfeng Zhou (Joe Zhou), Independent Researcher
 ORCID: [0009-0000-3755-6430](https://orcid.org/0009-0000-3755-6430)
@@ -52,7 +52,15 @@ sha256sum -c SHA256SUMS.txt
 
 The dataset is deposited at Zenodo: [10.5281/zenodo.25717394](https://doi.org/10.5281/zenodo.25717394).
 
-Two identifiers are in play and they are not interchangeable. The DOI above covers the **dataset**; `10.5281/zenodo.25749873` covers **this text and its release archive**.
+Three identifiers are in play and they are not interchangeable.
+
+| DOI | Covers |
+|---|---|
+| `10.5281/zenodo.25717394` | the **dataset** |
+| `10.5281/zenodo.25749872` | **this text, all versions** — resolves to the latest release; use this one to cite the work |
+| `10.5281/zenodo.25750237` | the `v1.0.1` archive only — fixed to that snapshot |
+
+The version-specific DOIs differ per release (`v1.0.0` is `10.5281/zenodo.25749873`); the concept DOI does not change, which is why the citation above uses it.
 
 ## Conflict of interest
 
@@ -67,4 +75,4 @@ Code (`dataset/verify.py`): MIT — see `LICENSE-CODE`.
 
 See `CITATION.cff`.
 
-> Zhou, Y. (2026). *Interest-Free Capture in AI Agent Institutions: Slot Stacking and Procedural Self-Certification in a Heterogeneous, Separately-Seated Multi-Agent Team*. Self-archived preprint. https://doi.org/10.5281/zenodo.25749873
+> Zhou, Y. (2026). *Interest-Free Capture in AI Agent Institutions: Slot Stacking and Procedural Self-Certification in a Heterogeneous, Separately-Seated Multi-Agent Team*. Self-archived preprint. https://doi.org/10.5281/zenodo.25749872

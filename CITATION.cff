@@ -7,9 +7,9 @@ authors:
     given-names: Yongfeng
     alias: Joe Zhou
     orcid: "https://orcid.org/0009-0000-3755-6430"
-version: 1.0.1
+version: 1.0.2
 date-released: "2026-12-29"
-doi: 10.5281/zenodo.25749873
+doi: 10.5281/zenodo.25749872
 license: CC-BY-4.0
 repository-code: "https://github.com/joezhouai/interest-free-capture"
 url: "https://51toko.com/research/interest-free-capture/"
