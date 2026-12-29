@@ -3,6 +3,7 @@
 **Slot Stacking and Procedural Self-Certification in a Heterogeneous, Separately-Seated Multi-Agent Team**
 
 **Status: self-archived preprint — not peer reviewed.**
+DOI: [10.5281/zenodo.25749873](https://doi.org/10.5281/zenodo.25749873)
 
 Author: Yongfeng Zhou (Joe Zhou), Independent Researcher
 ORCID: [0009-0000-3755-6430](https://orcid.org/0009-0000-3755-6430)
@@ -51,6 +52,8 @@ sha256sum -c SHA256SUMS.txt
 
 The dataset is deposited at Zenodo: [10.5281/zenodo.25717394](https://doi.org/10.5281/zenodo.25717394).
 
+Two identifiers are in play and they are not interchangeable. The DOI above covers the **dataset**; `10.5281/zenodo.25749873` covers **this text and its release archive**.
+
 ## Conflict of interest
 
 The author is the operator of the system reported in this study: the multi-agent system, its session protocols, its ledger, and its seating arrangement were designed, run, and observed by the author. This is a non-financial conflict of interest and is disclosed here. No financial conflict of interest exists; the author received no funding for this work.
@@ -62,6 +65,6 @@ Code (`dataset/verify.py`): MIT — see `LICENSE-CODE`.
 
 ## Citation
 
-See `CITATION.cff`. Until a DOI is minted for this repository, cite it as:
+See `CITATION.cff`.
 
-> Zhou, Y. (2026). *Interest-Free Capture in AI Agent Institutions: Slot Stacking and Procedural Self-Certification in a Heterogeneous, Separately-Seated Multi-Agent Team*. Self-archived preprint. https://github.com/joezhouai/interest-free-capture
+> Zhou, Y. (2026). *Interest-Free Capture in AI Agent Institutions: Slot Stacking and Procedural Self-Certification in a Heterogeneous, Separately-Seated Multi-Agent Team*. Self-archived preprint. https://doi.org/10.5281/zenodo.25749873

@@ -1,0 +1,38 @@
+{
+  "title": "Interest-Free Capture in AI Agent Institutions: Slot Stacking and Procedural Self-Certification in a Heterogeneous, Separately-Seated Multi-Agent Team",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-29",
+  "description": "<p>Self-archived preprint, not peer reviewed.</p><p>A single-system empirical study of an 18-ballot voting record produced by a heterogeneous, separately-seated multi-agent team. It identifies two mechanisms, slot stacking and procedural self-certification, through which a formally interest-free voting institution can still be captured, and reports the coding instrument, coded dataset and verification script used to reach that conclusion.</p><p>Code and data are included in the release archive; the dataset is also deposited separately at DOI 10.5281/zenodo.25717394.</p>",
+  "creators": [
+    {
+      "name": "Zhou, Yongfeng",
+      "orcid": "0009-0000-3755-6430",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "multi-agent systems",
+    "AI governance",
+    "institutional capture",
+    "procedural legitimacy",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25717394",
+      "relation": "isSupplementedBy",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/joezhouai/interest-free-capture",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Author is the operator of the system reported in this study: the multi-agent system, its session protocols, its ledger, and its seating arrangement were designed, run, and observed by the author. Non-financial conflict of interest, disclosed here. No funding."
+}
