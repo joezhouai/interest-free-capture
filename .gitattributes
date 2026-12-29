@@ -1,0 +1,3 @@
+# Disable all line-ending and encoding conversion so that the hashes in
+# SHA256SUMS.txt stay valid after clone on any platform.
+* -text -eol
